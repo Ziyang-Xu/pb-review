@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com https://fr.wiktionary.org https://en.wiktionary.org; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="复习" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#f2f2f6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)" />
+    <title>复习</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/icon180.png" />
+    <link rel="icon" href="icons/icon192.png" />
+    <link rel="stylesheet" href="phone.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="ui-segmented pane" id="decks" role="group" aria-label="词库">
+        <button type="button" data-deck="mine">搭配 <span></span></button>
+        <button type="button" data-deck="words">生词 <span></span></button>
+        <button type="button" data-deck="fr">高频词</button>
+      </div>
+    </header>
+    <main>
+      <section id="view"></section>
+      <footer id="credits"></footer>
+    </main>
+    <nav class="ui-segmented pane" id="tabs" aria-label="页面"></nav>
+    <div class="toast" id="toast" role="status"></div>
+    <script type="module" src="phone.js"></script>
+  </body>
+</html>
